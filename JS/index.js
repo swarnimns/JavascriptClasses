@@ -84,7 +84,8 @@
 // console.log(String(c));
 
 
-let x = "10";
+// let x = "10";
 
-console.log(typeof(Number(x)))
-console.log(Number(x))
+// console.log(typeof(Number(x)))
+// console.log(Number(x))
+
